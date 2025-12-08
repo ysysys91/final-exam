@@ -92,6 +92,17 @@ export default async function Home() {
             </a>
           </p>
           <p>
+            <strong>clerk-app :</strong>
+            <a
+              href="https://clerk-app-27ey.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 underline hover:text-blue-800"
+            >
+              https://clerk-app-27ey.vercel.app
+            </a>
+          </p>
+          <p>
             <strong>crud :</strong>
             <a
               href="https://crud-rosy-zeta.vercel.app"

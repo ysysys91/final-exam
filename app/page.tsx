@@ -94,45 +94,45 @@ export default async function Home() {
           <p>
             <strong>clerk-app :</strong>
             <a
-              href="https://clerk-app-27ey.vercel.app"
+              href="https://github.com/ysysys91/clerk-app"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 underline hover:text-blue-800"
             >
-              https://clerk-app-27ey.vercel.app
+              https://github.com/ysysys91/clerk-app
             </a>
           </p>
           <p>
             <strong>crud :</strong>
             <a
-              href="https://crud-rosy-zeta.vercel.app"
+              href="https://github.com/ysysys91/crud"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 underline hover:text-blue-800"
             >
-              https://crud-rosy-zeta.vercel.app
+              https://github.com/ysysys91/crud
             </a>
           </p>
           <p>
             <strong>crud-actions :</strong>
             <a
-              href="https://crud-actions.vercel.app"
+              href="https://github.com/ysysys91/crud-actions"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 underline hover:text-blue-800"
             >
-              https://crud-actions.vercel.app/
+              https://github.com/ysysys91/crud-actions
             </a>
           </p>
           <p>
             <strong>ably mall :</strong>
             <a
-              href="https://ably-mall-virid.vercel.app"
+              href="https://github.com/ysysys91/ably-mall"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-600 underline hover:text-blue-800"
             >
-              https://ably-mall-virid.vercel.app/
+              https://github.com/ysysys91/ably-mall
             </a>
           </p>
         </div>

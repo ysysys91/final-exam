@@ -72,12 +72,11 @@ export default async function Home() {
           <p>
             <strong>Team Project :</strong>
             <a
-              href="https://1111.com"
-              target="_blank"
+              href="https://classreview00.vercel.app"
               rel="noopener noreferrer"
               className="text-blue-600 underline hover:text-blue-800"
             >
-              1111 링크 이동
+              https://classreview00.vercel.app
             </a>
           </p>
 
@@ -90,6 +89,39 @@ export default async function Home() {
               className="text-blue-600 underline hover:text-blue-800"
             >
               https://github.com/ysysys91
+            </a>
+          </p>
+          <p>
+            <strong>crud :</strong>
+            <a
+              href="https://crud-rosy-zeta.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 underline hover:text-blue-800"
+            >
+              https://crud-rosy-zeta.vercel.app
+            </a>
+          </p>
+          <p>
+            <strong>crud-actions :</strong>
+            <a
+              href="https://crud-actions.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 underline hover:text-blue-800"
+            >
+              https://crud-actions.vercel.app/
+            </a>
+          </p>
+          <p>
+            <strong>ably mall :</strong>
+            <a
+              href="https://ably-mall-virid.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-600 underline hover:text-blue-800"
+            >
+              https://ably-mall-virid.vercel.app/
             </a>
           </p>
         </div>
